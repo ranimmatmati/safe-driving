@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model weights
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# Datasets and videos
+data/*
+!data/.gitkeep
+
+# Generated results
+outputs/*
+!outputs/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*

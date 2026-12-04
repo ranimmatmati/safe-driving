@@ -1,0 +1,3 @@
+
+opencv-python ##camera access, video processing and drawing detections.
+ultralytics  ##unning our YOLO vehicle detection model
